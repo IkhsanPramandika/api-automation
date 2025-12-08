@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Sport Reservation API Test Suite">
+    <test name="Category Regression">
+        <classes>
+            <class name="tests.auth.LoginTest"/>
+            <class name="tests.sportCategory.CreateSportCategoryTest"/>
+            <class name="tests.sportCategory.GetSportCategoryTest"/>
+            <class name="tests.sportCategory.UpdateSportCategoryTest"/>
+            <class name="tests.sportCategory.DeleteSportCategoryTest"/>
+        </classes>
+    </test>
+</suite>
